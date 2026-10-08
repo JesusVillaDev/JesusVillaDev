@@ -1,15 +1,3 @@
-<!--═══════════════════════════════════════════════════════════════════════════
-  PERFIL DE GITHUB · Jesús Francisco Gutiérrez Villa
-  ──────────────────────────────────────────────────────────────────────────
-  Todo el layout vive en SVG (carpeta /assets) porque GitHub elimina CSS y
-  aplica `table { display:block; width:max-content }` a las tablas, lo que
-  impide cualquier control real de anchos y simetría.
-
-  Retícula:  lienzo 1000 px · margen 40 · columnas exactas de 1/3 y 1/4.
-  Temas:     cada bloque tiene versión -dark y -light; <picture> elige sola.
-  Editar:    modifica assets/_generador.py y ejecuta `python3 _generador.py`.
-═══════════════════════════════════════════════════════════════════════════-->
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/header-light.svg">
   <img src="assets/header-dark.svg" width="100%" alt="Jesús Francisco Gutiérrez Villa — Ingeniería Informática, especialidad en Testing e Informática en la Nube. Michoacán, México. Disponible."/>
@@ -61,7 +49,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/trayectoria-light.svg">
-  <img src="assets/trayectoria-dark.svg" width="100%" alt="InnovaTecNM: participación en certámenes nacionales de innovación tecnológica del TecNM desarrollando proyectos de impacto. Certificaciones Cloud: acreditación AWS Cloud Practitioner Essentials e IBM SkillsBuild en desarrollo web e infraestructura. Diseño Gráfico y TI: acreditación técnica en Informática y Diseño Gráfico, sumando criterio visual, estética UI y maquetación."/>
+  <img src="assets/trayectoria-dark.svg" width="100%" alt="InnovaTecNM: participación en certámenes de innovación tecnológica del TecNM desarrollando proyectos de impacto. Certificaciones Cloud: acreditación AWS Cloud Practitioner Essentials e IBM SkillsBuild en desarrollo web e infraestructura. Diseño Gráfico y TI: acreditación técnica en Informática y Diseño Gráfico, sumando criterio visual, estética UI y maquetación."/>
 </picture>
 
 <br/>
