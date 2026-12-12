@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="304" viewBox="0 0 1000 304" role="img">
+<defs></defs>
+<rect x="0.5" y="0.5" width="999.0" height="303.0" fill="#FFFFFF" rx="14" stroke="#D6DDE4" stroke-width="1"/>
+<text x="40.0" y="42.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#0969DA" letter-spacing="2">01</text>
+<text x="66.0" y="42.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#1F2328" font-weight="600" letter-spacing="0.5">EDUCACIÓN</text>
+<text x="40.0" y="76.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#1F2328" font-weight="700">Ingeniería Informática</text>
+<rect x="369.5" y="59.0" width="100.5" height="22.0" fill="#F6F8FA" rx="11" stroke="#0969DA" stroke-width="1"/>
+<text x="419.7" y="73.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#0969DA" font-weight="600" text-anchor="middle" letter-spacing="1">9NO SEMESTRE</text>
+<text x="40.0" y="98.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#5B646E">Instituto Tecnológico Superior de Apatzingán</text>
+<text x="40.0" y="136.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#1F2328" font-weight="700">Técnico en Informática</text>
+<rect x="396.3" y="119.0" width="73.7" height="22.0" fill="#F6F8FA" rx="11" stroke="#D6DDE4" stroke-width="1"/>
+<text x="433.2" y="133.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#1A7F37" font-weight="600" text-anchor="middle" letter-spacing="1">TITULADO</text>
+<text x="40.0" y="158.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#5B646E">Instituto Milenio</text>
+<line x1="40.0" y1="182.0" x2="470.0" y2="182.0" stroke="#E4E9EE" stroke-width="1"/>
+<text x="40.0" y="212.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#0969DA" letter-spacing="2">02</text>
+<text x="66.0" y="212.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#1F2328" font-weight="600" letter-spacing="0.5">IDIOMAS</text>
+<rect x="40.0" y="228.0" width="209.0" height="46.0" fill="#F6F8FA" rx="10" stroke="#D6DDE4" stroke-width="1"/>
+<text x="56.0" y="256.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#1F2328" font-weight="600">Español</text>
+<text x="233.0" y="256.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#0969DA" text-anchor="end">Nativo</text>
+<rect x="261.0" y="228.0" width="209.0" height="46.0" fill="#F6F8FA" rx="10" stroke="#D6DDE4" stroke-width="1"/>
+<text x="277.0" y="256.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#1F2328" font-weight="600">Inglés</text>
+<text x="454.0" y="256.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#0969DA" text-anchor="end">Técnico / B1</text>
+<line x1="500.0" y1="28.0" x2="500.0" y2="276.0" stroke="#E4E9EE" stroke-width="1"/>
+<text x="530.0" y="42.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#0969DA" letter-spacing="2">03</text>
+<text x="556.0" y="42.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#1F2328" font-weight="600" letter-spacing="0.5">CERTIFICACIONES &amp; FORMACIÓN</text>
+<circle cx="535.0" cy="71.0" r="3" fill="#0969DA"/>
+<text x="548.0" y="76.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2328" font-weight="600">Desarrollo con IA: de 0 a Producción</text>
+<text x="548.0" y="93.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#818B98">BIG school</text>
+<circle cx="535.0" cy="116.0" r="3" fill="#0969DA"/>
+<text x="548.0" y="121.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2328" font-weight="600">AWS Cloud Practitioner Essentials</text>
+<text x="548.0" y="138.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#818B98">AWS</text>
+<circle cx="535.0" cy="161.0" r="3" fill="#0969DA"/>
+<text x="548.0" y="166.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2328" font-weight="600">Control de Versiones con Git</text>
+<text x="548.0" y="183.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#818B98">IBM SkillsBuild</text>
+<circle cx="535.0" cy="206.0" r="3" fill="#0969DA"/>
+<text x="548.0" y="211.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2328" font-weight="600">Desarrollo de Sitios para la Web</text>
+<text x="548.0" y="228.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#818B98">IBM SkillsBuild</text>
+<circle cx="535.0" cy="251.0" r="3" fill="#0969DA"/>
+<text x="548.0" y="256.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2328" font-weight="600">Fundamentos de Machine Learning</text>
+<text x="548.0" y="273.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#818B98">Wizeline / Google Day</text>
+</svg>

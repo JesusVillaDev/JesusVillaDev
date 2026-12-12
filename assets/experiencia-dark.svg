@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="258" viewBox="0 0 1000 258" role="img">
+<defs></defs>
+<rect x="0.5" y="0.5" width="999.0" height="257.0" fill="#0E131A" rx="14" stroke="#21262D" stroke-width="1"/>
+<rect x="30.0" y="30.0" width="30.0" height="24.0" fill="#161B22" rx="6" stroke="#21262D" stroke-width="1"/>
+<text x="45.0" y="46.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#58A6FF" font-weight="600" text-anchor="middle">01</text>
+<rect x="202.0" y="31.0" width="101.3" height="22.0" fill="#161B22" rx="11" stroke="#21262D" stroke-width="1"/>
+<text x="252.7" y="45.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6E7681" text-anchor="middle" letter-spacing="1.2">2024 – 2025</text>
+<text x="30.0" y="86.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#E6EDF3" font-weight="700" letter-spacing="-0.2">MACH Contadores</text>
+<text x="30.0" y="108.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#58A6FF">Proyecto privado</text>
+<line x1="30.0" y1="126.0" x2="303.3" y2="126.0" stroke="#1C2128" stroke-width="1"/>
+<text x="30.0" y="152.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">Proyecto privado para un despacho</text>
+<text x="30.0" y="173.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">contable: herramientas de contabilidad,</text>
+<text x="30.0" y="194.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">gestión de expedientes, cédulas de</text>
+<text x="30.0" y="215.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">facturación y bitácora de auditoría.</text>
+<rect x="363.3" y="30.0" width="30.0" height="24.0" fill="#161B22" rx="6" stroke="#21262D" stroke-width="1"/>
+<text x="378.3" y="46.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#58A6FF" font-weight="600" text-anchor="middle">02</text>
+<rect x="535.4" y="31.0" width="101.3" height="22.0" fill="#161B22" rx="11" stroke="#21262D" stroke-width="1"/>
+<text x="586.0" y="45.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#6E7681" text-anchor="middle" letter-spacing="1.2">2024 – 2026</text>
+<text x="363.3" y="86.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#E6EDF3" font-weight="700" letter-spacing="-0.2">EnfocaKids</text>
+<text x="363.3" y="108.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#58A6FF">enfocakids.com</text>
+<line x1="363.3" y1="126.0" x2="636.7" y2="126.0" stroke="#1C2128" stroke-width="1"/>
+<text x="363.3" y="152.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">Proyecto propio: plataforma web de</text>
+<text x="363.3" y="173.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">actividades cognitivas para niñas y</text>
+<text x="363.3" y="194.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">niños. En validaciones y pruebas del</text>
+<text x="363.3" y="215.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">sistema junto con una escuela.</text>
+<rect x="696.7" y="30.0" width="30.0" height="24.0" fill="#161B22" rx="6" stroke="#21262D" stroke-width="1"/>
+<text x="711.7" y="46.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#58A6FF" font-weight="600" text-anchor="middle">03</text>
+<rect x="890.3" y="31.0" width="79.7" height="22.0" fill="#161B22" rx="11" stroke="#21262D" stroke-width="1"/>
+<text x="930.2" y="45.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#3FB950" text-anchor="middle" letter-spacing="1.2">EN CURSO</text>
+<text x="696.7" y="86.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#E6EDF3" font-weight="700" letter-spacing="-0.2">Servicio Social</text>
+<text x="696.7" y="108.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#58A6FF">CIIE · TecNM Apatzingán</text>
+<line x1="696.7" y1="126.0" x2="970.0" y2="126.0" stroke="#1C2128" stroke-width="1"/>
+<text x="696.7" y="152.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">Página oficial del Centro de Incubación</text>
+<text x="696.7" y="173.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">e Innovación Empresarial (CIIE):</text>
+<text x="696.7" y="194.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">convocatoria, descarga de formatos y</text>
+<text x="696.7" y="215.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198A1">registro digital.</text>
+<line x1="333.3" y1="28.0" x2="333.3" y2="230.0" stroke="#1C2128" stroke-width="1"/>
+<line x1="666.7" y1="28.0" x2="666.7" y2="230.0" stroke="#1C2128" stroke-width="1"/>
+</svg>
