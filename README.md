@@ -17,10 +17,6 @@
   <img src="assets/experiencia-dark.svg" width="100%" alt="MACH Contadores (2024 – 2025), EnfocaKids (2024 – 2026) enfocakids.com y Servicio Social en el CIIE del TecNM Campus Apatzingán."/>
 </picture>
 
-<p align="center">
-  <a href="https://enfocakids.com"><sub>enfocakids.com ↗</sub></a>
-</p>
-
 <h2 align="center" id="proyectos">Proyectos Técnicos</h2>
 
 <a href="https://lemonchiffon-leopard-884511.hostingersite.com">
