@@ -1,112 +1,169 @@
-<!--═══════════════════════════════════════════════════════════════════════════
-  PERFIL DE GITHUB · Jesús Francisco Gutiérrez Villa
-  ──────────────────────────────────────────────────────────────────────────
-  Todo el layout vive en SVG (carpeta /assets) porque GitHub elimina CSS y
-  aplica `table { display:block; width:max-content }` a las tablas, lo que
-  impide cualquier control real de anchos y simetría.
-
-  Retícula:  lienzo 1000 px · margen 40 · columnas exactas de 1/3 y 1/4.
-  Temas:     cada bloque tiene versión -dark y -light; <picture> elige sola.
-  Editar:    modifica assets/_generador.py y ejecuta `python3 _generador.py`.
-═══════════════════════════════════════════════════════════════════════════-->
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/header-light.svg">
-  <img src="assets/header-dark.svg" width="100%" alt="Jesús Francisco Gutiérrez Villa — Ingeniería Informática, especialidad en Testing e Informática en la Nube. Michoacán, México. Disponible."/>
-</picture>
-
-<h2 align="center" id="perfil">Perfil</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/perfil-light.svg">
-  <img src="assets/perfil-dark.svg" width="100%" alt="Estudiante de Ingeniería Informática en último semestre, con especialidad en Testing e Informática en la Nube. Áreas: desarrollo backend, arquitectura de software y bases de datos."/>
-</picture>
-
-<h2 align="center" id="stack">Stack Tecnológico</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/stack-light.svg">
-  <img src="assets/stack-dark.svg" width="100%" alt="Backend: PHP, Node.js, Python, Java. Frontend: JavaScript, HTML, CSS, React. Software: MySQL, Docker, Git, GitHub. Sistemas: Linux, Ubuntu, Debian, Windows."/>
-</picture>
-
-<h2 align="center" id="proyectos">Proyectos Destacados</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/proyecto-01-light.svg">
-  <img src="assets/proyecto-01-dark.svg" width="100%" alt="EnfocaKids — Plataforma interactiva de estimulación y seguimiento cognitivo infantil con telemetría en tiempo real. Demostración en enfocakids.com"/>
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/proyecto-02-light.svg">
-  <img src="assets/proyecto-02-dark.svg" width="100%" alt="StudIA — Plataforma educativa para la creación y gestión personalizada de guías de estudio con IA."/>
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/proyecto-03-light.svg">
-  <img src="assets/proyecto-03-dark.svg" width="100%" alt="Chromind — PWA de dibujo infantil orientada a la lectura y acompañamiento del estado emocional a través del arte."/>
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/proyecto-04-light.svg">
-  <img src="assets/proyecto-04-dark.svg" width="100%" alt="Mach Contadores — Sistema integral de automatización de tareas y procesos para despacho contable."/>
-</picture>
-
-<h2 align="center" id="trayectoria">Trayectoria e Intereses</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/trayectoria-light.svg">
-  <img src="assets/trayectoria-dark.svg" width="100%" alt="InnovaTecNM: participación en certámenes nacionales de innovación tecnológica del TecNM desarrollando proyectos de impacto. Certificaciones Cloud: acreditación AWS Cloud Practitioner Essentials e IBM SkillsBuild en desarrollo web e infraestructura. Diseño Gráfico y TI: acreditación técnica en Informática y Diseño Gráfico, sumando criterio visual, estética UI y maquetación."/>
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/intereses-light.svg">
-  <img src="assets/intereses-dark.svg" width="100%" alt="Intereses: fútbol, voleibol, videojuegos, autodidacta."/>
-</picture>
-
-<h2 align="center" id="estadisticas">Estadísticas de GitHub</h2>
-
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-activity-graph.vercel.app/graph?username=JesusVillaDev&amp;bg_color=FFFFFF&amp;color=0969DA&amp;line=0969DA&amp;point=1F2328&amp;area=true&amp;area_color=0969DA&amp;hide_border=true&amp;radius=14">
-  <img width="92%" src="https://github-activity-graph.vercel.app/graph?username=JesusVillaDev&amp;bg_color=0E131A&amp;color=58A6FF&amp;line=58A6FF&amp;point=E6EDF3&amp;area=true&amp;area_color=58A6FF&amp;hide_border=true&amp;radius=14" alt="Gráfica de Actividad de GitHub"/>
-</picture>
+# Jesús Francisco Gutiérrez Villa
 
-<br/><br/>
+**Ingeniería Informática (9no Semestre)** · Instituto Tecnológico Superior de Apatzingán  
+<sub>Apatzingán, Michoacán</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JesusVillaDev&amp;theme=default">
-  <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JesusVillaDev&amp;theme=github_dark" alt="Resumen de Contribuciones y Perfil de GitHub"/>
-</picture>
+<br/>
+
+<a href="https://jesusvilladev.github.io/portfolio.github.io/"><img src="https://img.shields.io/badge/Portafolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portafolio"/></a>
+<a href="https://jesusvilladev.github.io/portfolio.github.io/CV_Jesus_Francisco_Gutierrez_Villa.pdf"><img src="https://img.shields.io/badge/Descargar%20CV-0F172A?style=for-the-badge&logo=adobeacrobatreader&logoColor=38BDF8" alt="Descargar CV"/></a>
+<a href="https://www.linkedin.com/in/jesusvilladev/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+<a href="mailto:jesusfgv.dev@gmail.com"><img src="https://img.shields.io/badge/Correo-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Correo"/></a>
+<a href="https://wa.me/524531110929"><img src="https://img.shields.io/badge/WhatsApp-0F172A?style=for-the-badge&logo=whatsapp&logoColor=38BDF8" alt="WhatsApp"/></a>
 
 </div>
 
-<h2 align="center" id="contacto">Contacto</h2>
+<br/>
 
-<p align="center">
-  Disponible para oportunidades laborales, prácticas profesionales y colaboración técnica.
-</p>
+---
 
-<p align="center">
-  <a href="mailto:jesusfgv.dev@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/btn-correo-light.svg"><img src="assets/btn-correo-dark.svg" alt="Correo: jesusfgv.dev@gmail.com"/></picture></a>
-  <a href="https://linkedin.com/in/jesusfgv"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" alt="LinkedIn: in/jesusfgv"/></picture></a>
-  <a href="https://github.com/JesusVillaDev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/btn-github-light.svg"><img src="assets/btn-github-dark.svg" alt="GitHub: JesusVillaDev"/></picture></a>
-</p>
+<h2 align="center">Experiencia</h2>
 
-<!-- PENDIENTE ▸ Botón de CV. Añade el archivo del CV al repo y descomenta:
-  <a href="assets/CV-Jesus-Gutierrez.pdf"><img src="assets/btn-cv-dark.svg" alt="Descargar CV"/></a> -->
+<table width="100%">
+  <tr>
+    <td width="33.33%" valign="top">
+      <strong>MACH Contadores</strong><br/>
+      <code>2024 – 2025</code> · <sub>Proyecto privado</sub>
+      <br/><br/>
+      Proyecto privado para un despacho contable: desarrollo de herramientas de contabilidad, como gestión de expedientes, cédulas de facturación y bitácora de auditoría.
+    </td>
+    <td width="33.33%" valign="top">
+      <strong>EnfocaKids</strong><br/>
+      <code>2024 – 2026</code> · <a href="https://enfocakids.com">enfocakids.com ↗</a>
+      <br/><br/>
+      Proyecto propio: plataforma web de actividades cognitivas para niñas y niños. Actualmente trabajo con una escuela en validaciones y pruebas del sistema.
+    </td>
+    <td width="33.33%" valign="top">
+      <strong>Servicio Social</strong><br/>
+      <code>En curso</code> · <sub>TecNM Apatzingán</sub>
+      <br/><br/>
+      Desarrollo de la página oficial del Centro de Incubación e Innovación Empresarial (CIIE) del TecNM Campus Apatzingán: convocatoria, formatos y registro digital.
+    </td>
+  </tr>
+</table>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesusVillaDev/JesusVillaDev/HEAD/assets/footer-light.svg">
-  <img src="assets/footer-dark.svg" width="100%" alt=""/>
-</picture>
+<br/>
 
+<h2 align="center">Proyectos Técnicos</h2>
 
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="24%" align="left">Proyecto</th>
+      <th width="58%" align="left">Descripción</th>
+      <th width="18%" align="center">Acceso</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>StudIA</strong></td>
+      <td>Plataforma de apoyo académico para repasar materias y dar seguimiento al estudio.</td>
+      <td align="center"><a href="https://lemonchiffon-leopard-884511.hostingersite.com"><strong>Demo en vivo ↗</strong></a></td>
+    </tr>
+    <tr>
+      <td><strong>Organizador Personal</strong></td>
+      <td>App de productividad para organizar tareas y rutina diaria, con temporizador Pomodoro.</td>
+      <td align="center"><a href="https://teal-butterfly-279512.hostingersite.com"><strong>Demo en vivo ↗</strong></a></td>
+    </tr>
+    <tr>
+      <td><strong>Chromind</strong></td>
+      <td>App de dibujo digital que analiza el lienzo: colores y distribución de los trazos.</td>
+      <td align="center"><a href="https://jesusvilladev.github.io/Chromind.github.io/"><strong>Demo en vivo ↗</strong></a></td>
+    </tr>
+    <tr>
+      <td><strong>ProtoLab</strong></td>
+      <td>Laboratorio web de circuitos electrónicos: diseña, guarda y comparte circuitos, con programación de microcontrolador.</td>
+      <td align="center"><code>Laboratorio web</code></td>
+    </tr>
+    <tr>
+      <td><strong>Git Tracker</strong></td>
+      <td>Visualizador local de repositorios Git que dibuja el grafo de ramas y commits en tiempo real.</td>
+      <td align="center"><code>Herramienta local</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
+<h2 align="center">Stack Tecnológico &amp; Herramientas</h2>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="22%"><strong>Stack Principal</strong></td>
+      <td width="78%">
+        <img src="https://img.shields.io/badge/PHP-0F172A?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP"/>
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/>
+        <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+        <img src="https://img.shields.io/badge/HTML-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML"/>
+        <img src="https://img.shields.io/badge/CSS-0F172A?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS"/>
+        <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+        <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="22%"><strong>Complementario</strong></td>
+      <td width="78%">
+        <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+        <img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java"/>
+        <img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter"/>
+      </td>
+    </tr>
+    <tr>
+      <td width="22%"><strong>Entorno</strong></td>
+      <td width="78%">
+        <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"/>
+        <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker"/>
+        <img src="https://img.shields.io/badge/Postman-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman"/>
+        <img src="https://img.shields.io/badge/Burp%20Suite-0F172A?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite"/>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
+<h2 align="center">Formación &amp; Certificaciones</h2>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Educación</strong>
+      <br/><br/>
+      <strong>Ingeniería Informática</strong> · <code>9no Semestre</code><br/>
+      <sub>Instituto Tecnológico Superior de Apatzingán</sub>
+      <br/><br/>
+      <strong>Técnico en Informática</strong> · <code>Titulado</code><br/>
+      <sub>Instituto Milenio</sub>
+      <br/><br/>
+      <strong>Idiomas</strong>
+      <br/><br/>
+      <strong>Español</strong> · <code>Nativo</code> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Inglés</strong> · <code>Técnico / B1</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Certificaciones &amp; Formación</strong>
+      <br/><br/>
+      • <strong>Desarrollo con IA: de 0 a Producción</strong><br/>
+      <sub>&nbsp;&nbsp;&nbsp;BIG school</sub><br/>
+      • <strong>AWS Cloud Practitioner Essentials</strong><br/>
+      <sub>&nbsp;&nbsp;&nbsp;AWS</sub><br/>
+      • <strong>Control de Versiones con Git</strong><br/>
+      <sub>&nbsp;&nbsp;&nbsp;IBM SkillsBuild</sub><br/>
+      • <strong>Desarrollo de Sitios para la Web</strong><br/>
+      <sub>&nbsp;&nbsp;&nbsp;IBM SkillsBuild</sub><br/>
+      • <strong>Fundamentos de Machine Learning</strong><br/>
+      <sub>&nbsp;&nbsp;&nbsp;Wizeline / Google Day</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+<div align="center">
+  <sub>Apatzingán, Michoacán &nbsp;·&nbsp; <a href="mailto:jesusfgv.dev@gmail.com">jesusfgv.dev@gmail.com</a> &nbsp;·&nbsp; <a href="https://wa.me/524531110929">+52 453 111 0929</a> &nbsp;·&nbsp; <a href="https://jesusvilladev.github.io/portfolio.github.io/">Portafolio</a></sub>
+</div>
